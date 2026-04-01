@@ -1,0 +1,15 @@
+{
+    "name": "My New R Project",
+    "image": "zhaoqiwei951219/r-in-container:0.0.1",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "REditorSupport.r",
+                "rdebugger.r-debugger",
+                "quarto.quarto",
+                "yzhang.markdown-all-in-one",
+                "ms-python.python"
+            ]
+        }
+    }
+}
